@@ -16,7 +16,7 @@ from .output import Printer
 
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
-        prog="xhs",
+        prog="xhs-cli",
         description="Xiaohongshu command line tool built on Spider_XHS",
     )
     parser.add_argument("--json", action="store_true", default=False)
