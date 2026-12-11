@@ -1,8 +1,8 @@
 {
-  "name": "spider_xhs",
-  "version": "1.0.0",
+  "name": "xhs-cli",
+  "version": "0.1.0",
   "private": true,
-  "description": "XHS API clients and local PC signing runtime",
+  "description": "Bundled Node runtime dependencies for xhs-cli",
   "dependencies": {
     "crypto-js": "^4.2.0"
   }

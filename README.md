@@ -1,6 +1,5 @@
 # xhs-cli
 
-[![CI](https://github.com/cv-cat/Spider_XHS/actions/workflows/ci.yml/badge.svg)](https://github.com/cv-cat/Spider_XHS/actions/workflows/ci.yml)
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue)](https://www.python.org/)
 [![Node.js](https://img.shields.io/badge/nodejs-20%2B-green)](https://nodejs.org/)
 [![License](https://img.shields.io/badge/license-MIT-orange)](LICENSE)
