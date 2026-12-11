@@ -1,0 +1,9 @@
+include README.md
+include LICENSE
+include NOTICE
+include CHANGELOG.md
+include requirements.txt
+recursive-include src/xhs_utils/node_modules *
+recursive-include src/xhs_utils/xhs_core/js *
+recursive-include src/xhs_utils/xhs_pc/js *
+recursive-include src/xhs_utils/xhs_creator/js *

@@ -1,0 +1,17 @@
+xhs-cli
+=======
+
+This project is derived from Spider_XHS:
+  https://github.com/cv-cat/Spider_XHS
+  Copyright (c) cv-cat
+  Licensed under the MIT License.
+
+CLI feature design was inspired by jackwener/xiaohongshu-cli:
+  https://github.com/jackwener/xiaohongshu-cli
+  Licensed under the Apache License 2.0.
+
+Bundled third-party runtime:
+  crypto-js 4.2.0
+  https://github.com/brix/crypto-js
+  Licensed under the MIT License. Its LICENSE file is included under
+  src/xhs_utils/node_modules/crypto-js/LICENSE.
