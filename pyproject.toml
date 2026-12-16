@@ -52,11 +52,6 @@ dev = [
 xhs-cli = "xhs_cli.main:main"
 xhs = "xhs_cli.main:main"
 
-[project.urls]
-Homepage = "https://github.com/cv-cat/Spider_XHS"
-Repository = "https://github.com/cv-cat/Spider_XHS"
-Issues = "https://github.com/cv-cat/Spider_XHS/issues"
-
 [tool.setuptools]
 include-package-data = true
 
